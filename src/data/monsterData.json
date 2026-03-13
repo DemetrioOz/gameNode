@@ -1,0 +1,37 @@
+[
+  {
+    "id": "slime",
+    "name": "Slime",
+    "health": 20,
+    "attack": 3,
+    "defense": 1,
+    "loot": [
+      {
+        "id": "slime_eye",
+        "name": "Slime Eye",
+        "chance": 100
+      }
+    ],
+    "power": [
+      {
+        "id": "slime_acid",
+        "name": "Slime Acid",
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "goblin",
+    "name": "Goblin",
+    "health": 35,
+    "attack": 7,
+    "defense": 3
+  },
+  {
+    "id": "orc",
+    "name": "Orc",
+    "health": 60,
+    "attack": 12,
+    "defense": 6
+  }
+]

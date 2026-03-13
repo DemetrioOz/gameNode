@@ -1,0 +1,9 @@
+{
+  "warrior": {
+    "name": "Warrior",
+    "description": "A strong and powerful warrior.",
+    "health": 100,
+    "attack": 10,
+    "defense": 10
+  }
+}

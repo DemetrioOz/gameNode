@@ -1,0 +1,16 @@
+{
+  "name": "gamenode",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "simplex-noise": "^4.0.3"
+  },
+  "type": "module"
+}

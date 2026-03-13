@@ -1,0 +1,8 @@
+import Entity from "./Entity.js";
+
+export default class Monster extends Entity {
+  constructor(id, name, health, attack, defense) {
+    super(name, health, attack, defense);
+    this.id = id;
+  }
+}
