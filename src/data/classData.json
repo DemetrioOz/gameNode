@@ -1,9 +1,58 @@
 {
-  "warrior": {
-    "name": "Warrior",
-    "description": "A strong and powerful warrior.",
+  "Exorcista": {
+    "description": "Um monge que combate criaturas demoníacas. Habilidades possíveis: Exorcismo, Proteção sagrada, Água benta que causa dano em monstros, Detectar corrupção.",
+    "style": "mais espiritual e focado contra monstros sobrenaturais.",
     "health": 100,
     "attack": 10,
-    "defense": 10
+    "defense": 10,
+    "abilities": []
+  },
+  "Monge Asceta": {
+    "description": "Um monge que treinou corpo e mente para sobreviver. Habilidades possíveis: Combate corpo a corpo, Resistência extrema, Meditação que regenera vida, Imunidade parcial a medo ou corrupção.",
+    "style": "monge guerreiro",
+    "health": 100,
+    "attack": 10,
+    "defense": 10,
+    "abilities": []
+  },
+  "Inquisidor": {
+    "description": "Um monge que decidiu purificar o mundo corrompido. Habilidades possíveis: Julgamento divino, Interrogatório, Caça a hereges ou criaturas, Armas santificadas",
+    "style": "mais agressivo e moralmente pesado.",
+    "health": 100,
+    "attack": 10,
+    "defense": 10,
+    "abilities": []
+  },
+  "Guardião do Mosteiro": {
+    "description": "Último defensor de um mosteiro antigo. Habilidades possíveis: Proteção de relíquias, Magias antigas, Barreira espiritual, Conhecimento de criaturas",
+    "style": "Defensivo, protetor e tradicional.",
+    "health": 100,
+    "attack": 10,
+    "defense": 10,
+    "abilities": []
+  },
+  "Cronista": {
+    "description": "Alguém que preserva conhecimento do mundo destruído. Habilidades possíveis: Conhecimento de monstros, Criação de talismãs, Decifrar textos antigos, Curar aliados",
+    "style": "Intelectual e estratégico",
+    "health": 100,
+    "attack": 10,
+    "defense": 10,
+    "abilities": []
+  },
+  "Cruzado Penitente": {
+    "description": "Um monge que pegou em armas após ver o mundo cair. Habilidades possíveis: Espada + fé, Aura que fortalece aliados, Sacrifício para proteger outros",
+    "style": "Agressivo, fanático e sacrificial",
+    "health": 100,
+    "attack": 10,
+    "defense": 10,
+    "abilities": []
+  },
+  "Discípulo do Silêncio": {
+    "description": "Eles se move sem som, o silêncio é considerado uma forma de oração. Habilidades possíveis: Passos Silenciosos, Golpe Misericordioso, Sombra do Claustro, Escuta Profunda, Punhal Consagrado",
+    "style": "Furtivo, paciente e extremamente disciplinado.",
+    "health": 100,
+    "attack": 10,
+    "defense": 10,
+    "abilities": []
   }
 }

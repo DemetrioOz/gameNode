@@ -1,7 +1,8 @@
 import Entity from "./Entity.js";
+import classData from "./data/classData.json" with { type: "json" };
 
 export default class Player extends Entity {
-  classe;
+  classPlayer;
   level;
   experience = 0;
   inventory = [];
@@ -11,13 +12,13 @@ export default class Player extends Entity {
     health,
     attack,
     defense,
-    classe,
+    classPlayer,
     level,
     experience,
     inventory,
   ) {
     super(name, health, attack, defense);
-    this.classe = classe;
+    this.classPlayer = classPlayer;
     this.level = level;
     this.experience = experience;
     this.inventory = inventory;
@@ -33,7 +34,6 @@ export default class Player extends Entity {
     } else if (entity.defense > this.attack) {
       return "Block";
     } else {
-      // Aqui está o cálculo do dano: ataque - defesa
       entity.health -= this.attack - entity.defense;
       if (entity.health <= 0) {
         return "Kill";
